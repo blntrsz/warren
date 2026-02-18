@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "@warren/functions",
+  "type": "module",
+  "private": true,
+  "packageManager": "bun@1.2.23",
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*.ts"
+  },
+  "scripts": {},
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@warren/core": "workspace:*",
+    "effect": "^3.19.18"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "@warren/core",
+  "type": "module",
+  "private": true,
+  "packageManager": "bun@1.2.23",
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*.ts"
+  },
+  "scripts": {},
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/dockerode": "^4.0.1",
+    "turbo": "^2.8.9"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@effect/cluster": "^0.56.4",
+    "@effect/language-service": "^0.74.0",
+    "@effect/platform": "^0.94.5",
+    "@octokit/rest": "^22.0.1",
+    "dockerode": "^4.0.9",
+    "effect": "^3.19.18"
+  }
+}
