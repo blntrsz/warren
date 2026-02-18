@@ -29,7 +29,7 @@ VPS      Start ──────┘      Fix comments  └───────
 ## Architecture
 
 - **@warren/core** — Effect-based backend: webhook server, GitHub API integration (Octokit), Docker container orchestration (Dockerode), agent lifecycle management
-- **@warren/web** — Dashboard UI (TanStack Start + React 19): monitor agents, view logs, manage repositories
+- **@warren/functions** — Serverless entrypoints (AWS Lambda handlers): receive webhooks and route events into @warren/core services
 
 ## Key Components
 
@@ -49,7 +49,7 @@ Humans interact exclusively through GitHub:
 - **Comment on PR** → triggers automated fixes
 - **Approve PR** → triggers merge
 
-No direct interaction with Warren is required beyond the dashboard for monitoring.
+No direct interaction with Warren is required beyond GitHub.
 
 ## Tech Stack
 
@@ -57,4 +57,4 @@ No direct interaction with Warren is required beyond the dashboard for monitorin
 - Docker (agent sandboxing)
 - Octokit (GitHub API)
 - Turborepo (monorepo)
-- TanStack Start, React 19, Tailwind v4 (dashboard)
+- AWS Lambda (serverless webhook handlers)
